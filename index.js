@@ -64,7 +64,7 @@ const sumofnumbers = (arr) => {
    }
    return num
 }
-console.log(sumofnumbers([1, 2, 3, 4]));
+// console.log(sumofnumbers([1, 2, 3, 4]));
 7.
 const findEvenNumbers = (arr) => {
    let evenNumbers = []
@@ -76,12 +76,15 @@ const findEvenNumbers = (arr) => {
    }
    return evenNumbers
 }
-console.log(findEvenNumbers([1, 2, 3, 4, 5, 6]));
+// console.log(findEvenNumbers([1, 2, 3, 4, 5, 6]));
 8.
 const capitalizeWords = (str) => {
+   return str
+      .split(" ").map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(" ");
+};
 
-
-}
+// Example
+console.log(capitalizeWords("hello world"));
 console.log(capitalizeWords('hello world'));
 
 9.
@@ -99,3 +102,28 @@ const factiorial = (num) => {
 
 }
 // console.log(factiorial(5));
+
+10.
+const pingpong = (nums) => {
+   let results = [];
+
+   for (let i = 0; i < nums.length; i++) {
+      let num = nums[i];
+
+      if (num % 3 === 0 && num % 5 === 0) {
+         results.push("PingPong");
+      } else if (num % 3 === 0) {
+         results.push("Ping");
+      } else if (num % 5 === 0) {
+         results.push("Pong");
+      } else {
+         results.push(num);
+      }
+   }
+
+   return results;
+};
+
+// Call with an array
+// console.log(pingpong([12, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16,17]));
+// 
