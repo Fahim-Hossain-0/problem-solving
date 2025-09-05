@@ -1,4 +1,4 @@
 const findLargestNumber = (arr) => {
    return Math.max(...arr);
 }
-// console.log(findLargestNumber([5,1,9,3]));
+console.log(findLargestNumber([5,1,9,3]));

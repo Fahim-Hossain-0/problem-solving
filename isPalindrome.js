@@ -6,6 +6,6 @@ const isPalindrome = (str) => {
    return false;
 }
 
-// console.log(isPalindrome("madam"));
-// console.log(isPalindrome("hello"));
+console.log(isPalindrome("madam"));
+console.log(isPalindrome("hello"));
 // console.log(isPalindrome("racecar"));
